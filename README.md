@@ -2,7 +2,7 @@
 
 Projeto simples em Python para detectar fraudes em transações de cartão de crédito.
 
-## Por que a acurácia engana?
+## Por que a precisão engana?
 
 A base tem **284.807 transações**, mas apenas **0,17% são fraudes** (492 casos).
 Um modelo que diz "não é fraude" para tudo acerta **99,83%** das vezes, mas não encontra nenhuma fraude. Por isso, avaliamos a classe de fraude (`Class = 1`) usando:
