@@ -1,4 +1,4 @@
-# Detecção de Fraude em Cartão de Crédito (Versão Simples)
+# Detecção de Fraude em Cartão de Crédito 
 
 Projeto simples em Python para detectar fraudes em transações de cartão de crédito.
 
